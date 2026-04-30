@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hola, soy DevDesdeCeroMX
 
-<!--
-**devdesdeceromx/DevDesdeCeroMX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Dev autodidacta  
+🚀 Construyendo proyectos reales desde cero  
+📚 Compartiendo aprendizaje práctico en tecnología  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+Aprendo haciendo y comparto el proceso.
+
+Este perfil documenta proyectos reales de:
+- Programación
+- Desarrollo web
+- Bases de datos
+- Automatización
+- Tecnología aplicada
+
+---
+
+## 🧩 En qué estoy trabajando
+
+🔹 Proyectos desde cero paso a paso  
+🔹 Sistemas reales aplicados  
+🔹 Contenido educativo para redes  
+
+---
+
+## 🛠️ Stack
+
+HTML | CSS | JavaScript | SQL | Git | GitHub | Arduino  
+
+---
+
+## 📌 Próximos proyectos
+
+🚧 Sistema con base de datos  
+🚧 Plataforma web desde cero  
+🚧 Proyectos prácticos  
+
+---
+
+## 🎥 Contenido
+
+🔗 TikTok: [PON AQUÍ TU LINK]
+
+---
+
+## ⚡ Filosofía
+
+> Aprender haciendo, desde cero.
